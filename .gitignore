@@ -1,0 +1,11 @@
+# Build output
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+out/
+
+# Puzzle inputs: Advent of Code asks not to publish them. Remove this line if your repo stays private.
+**/src/main/java/**/input.txt
