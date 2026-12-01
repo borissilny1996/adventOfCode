@@ -3,7 +3,6 @@ package aoc.y2026.day01;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import aoc.common.Input;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 class Day01Test {
