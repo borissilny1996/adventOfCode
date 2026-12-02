@@ -8,18 +8,21 @@ import org.junit.jupiter.api.Test;
 class Day02Test {
 
     private static final Input EXAMPLE = Input.of("""
-            paste the example input here
+            obbvb
             """);
 
     private final Day02 day = new Day02();
 
     @Test
     void part1() {
-        assertEquals("expected", String.valueOf(day.part1(EXAMPLE)));
+        assertEquals("16", String.valueOf(day.part1(EXAMPLE)));
     }
 
     @Test
     void part2() {
-        assertEquals("expected", String.valueOf(day.part2(EXAMPLE)));
+      assertEquals("32", String.valueOf(day.part2(Input.of("rybryb"))));
+      assertEquals("33", String.valueOf(day.part2(Input.of("vrvbvg"))));
+      assertEquals("55", String.valueOf(day.part2(Input.of("groovyyoyo"))));
+      assertEquals("103", String.valueOf(day.part2(Input.of("roygbvroygbvroygbv"))));
     }
 }
