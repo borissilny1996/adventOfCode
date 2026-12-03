@@ -8,18 +8,105 @@ import org.junit.jupiter.api.Test;
 class Day03Test {
 
     private static final Input EXAMPLE = Input.of("""
-            paste the example input here
+            #...#
+            .....
+            .....
+            .....
+            #...#
             """);
 
     private final Day03 day = new Day03();
 
     @Test
     void part1() {
-        assertEquals("expected", String.valueOf(day.part1(EXAMPLE)));
+        assertEquals("1", String.valueOf(day.part1(EXAMPLE)));
+        assertEquals("1", String.valueOf(day.part1(Input.of("""
+           .#..#
+           .....
+           .....
+           .#..#
+           .....
+           """))));
+
+        assertEquals("2", String.valueOf(day.part1(Input.of("""
+           #..#
+           .##.
+           .##.
+           #..#
+           """))));
+
+        assertEquals("2", String.valueOf(day.part1(Input.of("""
+           #...#
+           .....
+           ..#.#
+           .....
+           #.#.#
+           """))));
+
+        assertEquals("5", String.valueOf(day.part1(Input.of("""
+           #.#.#
+           .....
+           #.#.#
+           .....
+           #.#.#
+           """))));
+
+        assertEquals("30", String.valueOf(day.part1(Input.of("""
+           #####
+           #####
+           #####
+           #####
+           #####
+           """))));
     }
 
     @Test
     void part2() {
-        assertEquals("expected", String.valueOf(day.part2(EXAMPLE)));
+        assertEquals("1", String.valueOf(day.part2(EXAMPLE)));
+        assertEquals("1", String.valueOf(day.part2(Input.of("""
+           .#...
+           ....#
+           .....
+           #....
+           ...#.
+           """))));
+
+        assertEquals("1", String.valueOf(day.part2(Input.of("""
+                ..#..
+                .....
+                #...#
+                .....
+                ..#..
+           """))));
+
+        assertEquals("6", String.valueOf(day.part2(Input.of("""
+                ..#....
+                ....#..
+                .#....#
+                ...#...
+                #....#.
+                ..#....
+                ....#..
+           """))));
+
+        assertEquals("6", String.valueOf(day.part2(Input.of("""
+                #..#..#
+                .......
+                .......
+                #..#..#
+                .......
+                .......
+                #..#..#
+           """))));
+
+        assertEquals("196", String.valueOf(day.part2(Input.of("""
+                #######
+                #######
+                #######
+                #######
+                #######
+                #######
+                #######
+           """))));
     }
 }
