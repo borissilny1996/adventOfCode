@@ -8,18 +8,40 @@ import org.junit.jupiter.api.Test;
 class Day04Test {
 
     private static final Input EXAMPLE = Input.of("""
-            paste the example input here
+            rgbrgbrgbr
+            ?rv
+            o??v???y
+            ??bg?v??
+            ??b?????
+            ???
             """);
 
     private final Day04 day = new Day04();
 
     @Test
     void part1() {
-        assertEquals("expected", String.valueOf(day.part1(EXAMPLE)));
+        assertEquals("16", String.valueOf(day.part1(EXAMPLE)));
     }
 
     @Test
     void part2() {
-        assertEquals("expected", String.valueOf(day.part2(EXAMPLE)));
+        assertEquals("16", String.valueOf(day.part2(
+                Input.of("""
+                        rro??
+                        ?g
+                        ?g???
+                        ??r?????
+                        ??g?
+                        ??
+                        yy?v?o
+                        ???v
+                        b?g??
+                        ?y??v?or
+                        ????r?o
+                        ??
+                        ?????
+                        ?r??v?r
+                        """)
+        )));
     }
 }
