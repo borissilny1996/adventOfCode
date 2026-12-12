@@ -7,15 +7,34 @@ import org.junit.jupiter.api.Test;
 
 class Day09Test {
 
+    private static final Input EXAMPLE_S = Input.of("""
+            ...#..
+            ......
+            F...F.
+            L..7..
+            ......
+            ...#..
+            """);
+
     private static final Input EXAMPLE = Input.of("""
-            paste the example input here
+            ..........
+            .|.F..|...
+            ..|....-..
+            ...L.F-..J
+            L...#...-.
+            .....-...|
+            ..7#L..|..
+            |.........
+            ..||..-.-.
+            ..........
             """);
 
     private final Day09 day = new Day09();
 
     @Test
     void part1() {
-        assertEquals("expected", String.valueOf(day.part1(EXAMPLE)));
+        assertEquals("290521", String.valueOf(day.part1(EXAMPLE_S)));
+        assertEquals("1853455", String.valueOf(day.part1(EXAMPLE)));
     }
 
     @Test
